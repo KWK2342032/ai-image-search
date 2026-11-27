@@ -1,0 +1,10 @@
+streamlit
+torch
+faiss-cpu
+numpy
+pillow
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+pytest
