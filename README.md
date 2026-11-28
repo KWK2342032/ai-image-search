@@ -72,19 +72,12 @@ pytest
 <!-- TODO: 実測値を記入 / fill in measured values from the 動作状況 tab -->
 | 項目 / Metric | 値 / Value |
 |---|---|
-| 登録画像数 / Images indexed | 〇〇 |
-| 検索時間 / Search time | 〇〇 ms |
-| 全件作り直し / Full rebuild | 〇〇 s |
-| 差分更新 (1件追加) / Incremental (1 new image) | 〇〇 s |
-| 実行環境 / Hardware | CPU / GPU: 〇〇 |
+| 登録画像数 / Images indexed | 162 |
+| 検索時間 / Search time | 0.08 ms |
+| 全件作り直し / Full rebuild | 15.25 s |
+| 差分更新 (1件追加) / Incremental (1 new image) | 0.14 s |
+| 実行環境 / Hardware | CPU: AMD Ryzen 7 9700X / RAM 64GB（GPU未使用）|
 
-## 今後の課題 / Roadmap
-
-- [ ] 日本語の意味検索（現在CLIPは英語のみ対応。日本語はプロンプトのキーワード一致のみ） / Japanese semantic search (CLIP is English-only; Japanese currently matches prompt keywords only), e.g. a multilingual CLIP model
-- [ ] 大量画像向けのインデックス (`IndexIVFFlat` / `IndexHNSWFlat`) / approximate indexes for large collections
-- [ ] 検索精度の定量評価 (Recall@k) / quantitative evaluation of search quality
-- [ ] 類似画像・重複画像の検出 / near-duplicate detection
-- [ ] 画像から検索 (image-to-image search)
 
 ## 技術スタック / Tech stack
 
